@@ -118,6 +118,38 @@ AI can help generate variations, but the team still needs to decide what is bein
 
 Good experiments do not need fake precision. Early data may be thin. Results may be noisy. The useful habit is writing down what the team expected, what actually happened, and what decision changes next.
 
+## Should a SaaS startup use AI for SEO, paid ads, or both?
+
+Both can work, but AI does a different job in each, and the risks are different.
+
+**For SEO, use AI to structure what you already know, not to produce volume.** Search content for a SaaS product earns its place when it answers a buyer question better than what already ranks: a setup walkthrough, an honest comparison of approaches, an explanation of a problem your team sees every week in sales calls. AI is useful for turning call notes, support answers, and product docs into a clear outline and first draft. It is a poor substitute for the product knowledge itself.
+
+Google's own guidance is direct about this. It says generative AI can help with research and with adding structure to original content, but that using it to generate many pages without adding value for users may violate its spam policy on scaled content abuse. It also says to fact-check AI-generated content before publishing, including titles and meta descriptions. In practice: fewer pages, each one grounded in something your team actually knows.
+
+**For paid ads, use AI to widen the set of messages you test, and keep the decision with the team.** Early paid budgets are small, so every test should have a written hypothesis: which audience, which promise, which landing page, what counts as a good next step. AI can draft headline and description variations from the campaign brief and summarize results afterwards. It should not quietly change the promise between the ad and the trial experience.
+
+A simple way to split them:
+
+| | SEO content | Paid ads |
+|---|---|---|
+| What it's good for | Answering questions buyers already search for; compounding over months | Testing a message or audience quickly; reaching people before they search |
+| Where AI helps most | Outlines and drafts from real product knowledge; refreshing existing pages | Variations from one brief; hypothesis notes; result summaries |
+| Main risk | Thin, generic pages at scale | Optimizing for clicks that don't activate |
+| Human check | Fact-check every claim and the metadata | Approve budget, audience, and the promise before launch |
+
+If you only have time for one in the first months, pick the one that matches your demand constraint: if buyers don't know the category exists, paid tests teach you which message lands; if buyers are already searching for the problem, a few strong answers can work for a long time.
+
+## Who does the marketing work before you hire a team?
+
+"AI marketing workforce" sounds like a replacement for people. In an early SaaS company it works better as a division of labor:
+
+- **Founder or product lead:** owns positioning, the demand constraint, and final approval of anything public. This shouldn't be delegated early.
+- **AI workflow:** turns the campaign brief into channel drafts, adapts proof into different formats, drafts follow-up messages, and summarizes the weekly review.
+- **Specialist help (contractor or agency), when needed:** deep channel work you can't learn quickly, like technical SEO fixes or a complex paid-search account.
+- **First marketing hire, later:** once there is a loop worth owning, someone who can run it every week and decide what to stop.
+
+The handoff that matters is between the people who know the customer and the system that produces the assets. If customer knowledge doesn't reach the drafts, the output gets generic fast, whoever or whatever writes it.
+
 ## Capture proof without inventing traction
 
 SaaS marketing gets stronger when proof is specific. It gets weaker when it tries to sound bigger than it is.
@@ -171,3 +203,8 @@ For most SaaS startups, the best starting sequence is:
 7. Turn the lesson into the next campaign.
 
 That is the practical value of AI marketing for SaaS startups. Not more generic content. Not a pile of disconnected drafts. A demand loop that helps a lean team act like it has more marketing capacity than it does, while still keeping strategy, judgment, and claims grounded in reality.
+
+Sources, checked December 3, 2026:
+
+- Google Search Central: [Google Search's guidance on using generative AI content on your website](https://developers.google.com/search/docs/fundamentals/using-gen-ai-content)
+- Google Search Central blog: [Google Search's guidance about AI-generated content](https://developers.google.com/search/blog/2023/02/google-search-and-ai-content) (February 8, 2023)
