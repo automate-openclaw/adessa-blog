@@ -158,6 +158,41 @@ Each tool may be good on its own. The problem is the handoff. Someone still has 
 
 An AI marketing platform should reduce that coordination burden.
 
+## Should you build your own AI content pipeline instead?
+
+Some teams skip both categories and wire up their own: a language model writes drafts, an automation tool or script moves them around, and the platforms' own APIs publish them. It can work, especially for a team with a developer and only one or two accounts. The hard part is rarely the model. It's everything around it.
+
+Here is how the three options usually compare. This is our read of the tradeoffs, not a benchmark:
+
+| | Build your own pipeline | Each platform's built-in tools | An AI social tool or marketing platform |
+|---|---|---|---|
+| Cost | Model usage, developer time, and ongoing maintenance whenever an API changes | Usually included with the platform | A subscription |
+| Control | Highest: your prompts, your approval steps, your data | Lowest: one platform's features and defaults | In between: depends on approval settings and what you can edit |
+| Quality | Only as good as the brand context, prompts and review you build in | Fine inside one channel, with no shared context across channels | Depends on how much business context it keeps and whether results shape the next drafts |
+| Publishing access | You apply for API access and approvals yourself | Native; nothing to apply for | The vendor holds the API access and approvals |
+| Who fixes it when a post fails | You | The platform | The vendor |
+
+### The part teams underestimate: publishing access
+
+Drafting is easy to build. Publishing is where in-house pipelines stall:
+
+- **Instagram.** API publishing needs a Meta app with the content-publishing permission, a professional account, and media hosted on a public server at the moment of publishing. Meta says App Review is not required if everyone using the app has a role on it, such as your own team. Once clients or anyone else connect their accounts, the app has to pass App Review first.
+- **TikTok.** Your app must be approved for the `video.publish` scope, and until your API client passes TikTok's audit, everything it posts is restricted to private viewing.
+- **Caps still apply.** The publishing limits in the section below (Instagram's rolling 24-hour cap, TikTok's daily API post cap) apply to your own app too, so your pipeline has to track them.
+
+### When building makes sense
+
+Building your own is reasonable when:
+
+- A developer will own it, including fixes, not just the first version
+- You manage one or two brands, so approvals and connections stay simple
+- You mainly need drafts, and a person still posts by hand
+- You want full control over prompts and data, and that is worth the maintenance
+
+It gets expensive when you manage many client accounts, need several platforms to publish automatically, or nobody owns the pipeline after launch. At that point the hidden work looks a lot like the tool-stitching problem above, just in code.
+
+If you want to keep working in the AI assistant you already use, some platforms also connect to it directly. Adessa's [API and MCP access](/api-access) is one example.
+
 ## A practical buyer checklist
 
 Before choosing between an AI social media tool and an AI marketing platform, ask these questions:
@@ -169,6 +204,7 @@ Before choosing between an AI social media tool and an AI marketing platform, as
 5. Who will connect engagement to leads, sales, bookings, or trials?
 6. How many tools will we still need after buying this one?
 7. Will this reduce weekly work, or create more assets to manage?
+8. If we built this ourselves, who would own API access, approvals and maintenance after the first version?
 
 The answers usually make the category obvious.
 
@@ -194,6 +230,10 @@ Sources, checked November 26, 2026:
 
 - TikTok for Developers: [Content Posting API: Get Started (Direct Post)](https://developers.tiktok.com/doc/content-posting-api-get-started), [Upload content](https://developers.tiktok.com/doc/content-posting-api-get-started-upload-content) and [Direct Post reference](https://developers.tiktok.com/doc/content-posting-api-reference-direct-post)
 - Meta for Developers: [Instagram Platform: Content Publishing](https://developers.facebook.com/docs/instagram-platform/content-publishing/)
+
+Additional sources, checked December 10, 2026:
+
+- Meta for Developers: [App Review process](https://developers.facebook.com/docs/resp-plat-initiatives/individual-processes/app-review)
 
 ## Red flags in both categories
 
