@@ -18,6 +18,7 @@ If you only have ten minutes, match what you see in the account to the most like
 | Few impressions and clicks on proven terms | Bids or relevance too low | Check relevance and bids on terms that already convert | Adding more broad keywords |
 | High ACOS only on a new product | Launch spend | Give the launch a time window and a spend ceiling | Holding a launch to a profit-campaign target |
 | ACOS falls, but total sales fall too | Cuts reached profitable traffic | Check total sales and TACOS alongside ACOS | Treating a lower ACOS as the win by itself |
+| Cost per click rising without a keyword bid change | Bidding strategy, placement, audience or schedule boosts raising the bid | Check the campaign's bidding strategy and bid adjustments (below) | Cutting every keyword bid before checking the multipliers |
 
 The rest of this plan works through those levers in order over 30 days.
 
@@ -132,6 +133,34 @@ Instead of blunt bid cuts, use intent-based bid decisions:
 - Keep experimental bids small until conversion data is clear.
 
 Lowering ACOS is not just about paying less per click. It is about paying more for the clicks that are worth it and less for the clicks that are not.
+
+### Check the settings that raise your bids for you
+
+Before you cut keyword bids, check whether a campaign setting is raising them. In Sponsored Products, several settings can increase your bid automatically, and most of them stack on top of each other.
+
+| Setting | What Amazon says it does | How it can push ACOS up | What to check |
+|---|---|---|---|
+| Dynamic bids – up and down | Raises or lowers your bid by up to 100% depending on how likely a click is to convert | Higher bids on clicks Amazon expects to convert, including on terms already above your break-even | Whether the campaign has enough history. Amazon describes down only as suited to new advertisers and strict budgets |
+| Placement adjustments | Adds your percentage for top of search, rest of search or product pages, on top of the bidding strategy | The boost applies to every eligible auction in that placement, including terms that don't convert there | Placement results on the campaign's bid adjustment tab |
+| Audience bid boosts | Adds a percentage when the shopper is in a selected audience; the highest audience boost combines with placement boosts | Another multiplier on top of the others | Which audiences are boosted, and how they perform on the Audiences tab |
+| Schedule bid rules | Raise bids at set times, days, date ranges or events; rules add together and apply on top of placement adjustments | Increases keep running after the hours that justified them stop converting | The hourly campaign report in Report Center (last 30 days). Amazon recommends pairing it with a schedule-based budget rule |
+| Rule-based bidding | Adjusts bids toward a ROAS goal and can raise them up to 5 times your adjusted bid | A loose ROAS target leaves room for bids to climb | The ROAS target you set. Amazon suggests waiting at least two weeks for data before setting one. Schedule bid rules can't run on rule-based campaigns |
+
+Amazon's own example shows how they combine: a $1.00 bid with a 50% top-of-search adjustment becomes $1.50 when the ad is eligible for top of search, and dynamic bids – up and down can raise it further, up to $3.00.
+
+Now compare that with what a click is worth to you. Illustrative example (not a benchmark): with the $40 product and 30% pre-ad margin from Day 1, each sale leaves $12 before ads. If about one in ten clicks on a term turns into an order, a click is worth about $1.20 before the term starts losing money.
+
+> Break-even cost per click ≈ price × pre-ad margin × conversion rate
+
+A setting that lets that term's bid reach $3.00 gives it room to cost well over twice what a click is worth.
+
+What to change first:
+
+- If a campaign is above break-even and uses dynamic bids – up and down, test down only or fixed bids on that campaign before cutting keyword bids everywhere.
+- Lower or remove placement boosts where the placement results show spend without orders.
+- Change one setting at a time and give it about a week before judging, so you know which change moved ACOS.
+
+Sources: Amazon Ads Support Center, [Bidding strategies for Sponsored Products](https://advertising.amazon.com/help/GCU2BUWJH2W3A8Z7) and [Adjust Sponsored Products bids](https://advertising.amazon.com/help/GYYZVM7LGSRYGWV5) (both updated September 28, 2026) and [Bidding rules for Sponsored Products](https://advertising.amazon.com/help/GDLQ5D2BNFCAU3TW) (updated July 14, 2026). Checked December 17, 2026.
 
 ## Days 16-20: improve the product page before blaming ads
 
